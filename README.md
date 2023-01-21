@@ -1,7 +1,7 @@
-## com-dissasembler
-Partial 8086 dissasembler
+# 8086 disassembler
+Partial 8086 disassembler
 
-# Instuctions
+## Instructions
 ### MOV
 1000 10dw mod reg r/m [shift] – MOV register <=> register/memory\
 1000 11d0 mod 0sr r/m [shift] – MOV segment register  <=> register/memory\
@@ -33,6 +33,11 @@ v - push size {0 = 1 bit; 1 = cl}\
 w - operand size {0 = 1 byte; 1 = 2 bytes}\
 
 
-# Run in DoxBox
-c dis\
+## Build and run in DOSBox
+Building needs `tasm.exe` and `tlink.exe` (Turbo Assembler) in `dis`, they are not included.
+
+```
+cd dis
+c.bat dis
 dis.exe mano.com kodas.asm
+```
